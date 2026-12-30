@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "tn.fsb.budget.app-debug-22:/layout_item_transaction.xml.flat",
+        "source": "tn.fsb.budget.app-main-24:/layout/item_transaction.xml"
+    },
+    {
+        "merged": "tn.fsb.budget.app-debug-22:/layout_activity_stats.xml.flat",
+        "source": "tn.fsb.budget.app-main-24:/layout/activity_stats.xml"
+    },
+    {
+        "merged": "tn.fsb.budget.app-debug-22:/layout_activity_main.xml.flat",
+        "source": "tn.fsb.budget.app-main-24:/layout/activity_main.xml"
+    },
+    {
+        "merged": "tn.fsb.budget.app-debug-22:/menu_main_menu.xml.flat",
+        "source": "tn.fsb.budget.app-main-24:/menu/main_menu.xml"
+    },
+    {
+        "merged": "tn.fsb.budget.app-debug-22:/layout_activity_edit.xml.flat",
+        "source": "tn.fsb.budget.app-main-24:/layout/activity_edit.xml"
+    }
+]

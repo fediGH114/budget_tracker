@@ -1,0 +1,98 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="tn.fsb.budget"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <permission
+11-->[androidx.core:core:1.9.0] C:\Users\ASUS\.gradle\caches\9.6.0\transforms\24decc2cb5c9307d7d78a3dec04fa71b\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+12        android:name="tn.fsb.budget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.9.0] C:\Users\ASUS\.gradle\caches\9.6.0\transforms\24decc2cb5c9307d7d78a3dec04fa71b\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.9.0] C:\Users\ASUS\.gradle\caches\9.6.0\transforms\24decc2cb5c9307d7d78a3dec04fa71b\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="tn.fsb.budget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.9.0] C:\Users\ASUS\.gradle\caches\9.6.0\transforms\24decc2cb5c9307d7d78a3dec04fa71b\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.9.0] C:\Users\ASUS\.gradle\caches\9.6.0\transforms\24decc2cb5c9307d7d78a3dec04fa71b\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:4:5-29:19
+18        android:allowBackup="true"
+18-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:5:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.9.0] C:\Users\ASUS\.gradle\caches\9.6.0\transforms\24decc2cb5c9307d7d78a3dec04fa71b\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+22        android:label="@string/app_name"
+22-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:6:9-41
+23        android:supportsRtl="true"
+23-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:7:9-35
+24        android:testOnly="true"
+25        android:theme="@style/Theme.BudgetTracker" >
+25-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:8:9-51
+26
+27        <!-- Activité principale : action MAIN + catégorie LAUNCHER -->
+28        <activity
+28-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:11:9-18:20
+29            android:name="tn.fsb.budget.ui.MainActivity"
+29-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:12:13-44
+30            android:exported="true" >
+30-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:13:13-36
+31            <intent-filter>
+31-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:14:13-17:29
+32                <action android:name="android.intent.action.MAIN" />
+32-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:15:17-69
+32-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:15:25-66
+33
+34                <category android:name="android.intent.category.LAUNCHER" />
+34-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:16:17-77
+34-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:16:27-74
+35            </intent-filter>
+36        </activity>
+37
+38        <!-- Toute activité doit être déclarée, sinon ActivityNotFoundException -->
+39        <activity
+39-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:21:9-24:61
+40            android:name="tn.fsb.budget.ui.EditActivity"
+40-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:22:13-44
+41            android:exported="false"
+41-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:23:13-37
+42            android:parentActivityName="tn.fsb.budget.ui.MainActivity" />
+42-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:24:13-58
+43        <activity
+43-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:25:9-28:61
+44            android:name="tn.fsb.budget.ui.StatsActivity"
+44-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:26:13-45
+45            android:exported="false"
+45-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:27:13-37
+46            android:parentActivityName="tn.fsb.budget.ui.MainActivity" />
+46-->C:\Users\ASUS\Downloads\BudgetTracker\BudgetTracker\app\src\main\AndroidManifest.xml:28:13-58
+47
+48        <provider
+48-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\9.6.0\transforms\d5bc19e44fa755c2c473a9ff486a3145\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+49            android:name="androidx.startup.InitializationProvider"
+49-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\9.6.0\transforms\d5bc19e44fa755c2c473a9ff486a3145\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+50            android:authorities="tn.fsb.budget.androidx-startup"
+50-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\9.6.0\transforms\d5bc19e44fa755c2c473a9ff486a3145\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+51            android:exported="false" >
+51-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\9.6.0\transforms\d5bc19e44fa755c2c473a9ff486a3145\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+52            <meta-data
+52-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\9.6.0\transforms\d5bc19e44fa755c2c473a9ff486a3145\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+53                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+53-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\9.6.0\transforms\d5bc19e44fa755c2c473a9ff486a3145\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+54                android:value="androidx.startup" />
+54-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\9.6.0\transforms\d5bc19e44fa755c2c473a9ff486a3145\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+55            <meta-data
+55-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\ASUS\.gradle\caches\9.6.0\transforms\7b81e41c7e3c0779c010cd78ac8d1349\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+56                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+56-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\ASUS\.gradle\caches\9.6.0\transforms\7b81e41c7e3c0779c010cd78ac8d1349\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+57                android:value="androidx.startup" />
+57-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\ASUS\.gradle\caches\9.6.0\transforms\7b81e41c7e3c0779c010cd78ac8d1349\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+58        </provider>
+59    </application>
+60
+61</manifest>

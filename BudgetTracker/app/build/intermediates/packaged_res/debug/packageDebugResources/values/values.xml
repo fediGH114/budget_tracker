@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="categories_expense">
+        <item>Alimentation</item>
+        <item>Transport</item>
+        <item>Logement</item>
+        <item>Loisirs</item>
+        <item>Santé</item>
+        <item>Études</item>
+        <item>Autre</item>
+    </string-array>
+    <string-array name="categories_income">
+        <item>Salaire</item>
+        <item>Bourse</item>
+        <item>Cadeau</item>
+        <item>Autre</item>
+    </string-array>
+    <color name="accent">#F2A541</color>
+    <color name="card">#F4F7F6</color>
+    <color name="expense">#C62828</color>
+    <color name="income">#2E7D32</color>
+    <color name="primary">#2E7D6B</color>
+    <color name="primary_dark">#1F5A4C</color>
+    <color name="text_secondary">#6B7773</color>
+    <string name="add">Ajouter</string>
+    <string name="app_name">Budget Tracker</string>
+    <string name="balance">Solde</string>
+    <string name="cancel">Annuler</string>
+    <string name="category">Catégorie</string>
+    <string name="date">Date</string>
+    <string name="delete">Supprimer</string>
+    <string name="delete_message">Voulez-vous vraiment supprimer « %1$s » ?</string>
+    <string name="delete_title">Supprimer ?</string>
+    <string name="deleted">Opération supprimée</string>
+    <string name="empty_list">Aucune opération.\nAppuyez sur « Ajouter » pour commencer.</string>
+    <string name="error_amount">Montant invalide</string>
+    <string name="error_title">Veuillez saisir un titre</string>
+    <string name="expenses">Dépenses</string>
+    <string name="hint_amount">Montant (TND)</string>
+    <string name="hint_note">Note (facultatif)</string>
+    <string name="hint_title">Titre</string>
+    <string name="income">Revenus</string>
+    <string name="save">Enregistrer</string>
+    <string name="saved">Opération enregistrée</string>
+    <string name="stats">Statistiques</string>
+    <string name="stats_empty">Pas encore de dépenses à afficher.</string>
+    <string name="stats_title">Dépenses par catégorie</string>
+    <string name="title_edit">Modifier l\'opération</string>
+    <string name="title_new">Nouvelle opération</string>
+    <string name="type_expense">Dépense</string>
+    <string name="type_income">Revenu</string>
+    <style name="Theme.BudgetTracker" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+    </style>
+</resources>

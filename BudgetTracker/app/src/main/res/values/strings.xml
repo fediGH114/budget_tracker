@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Budget Tracker</string>
+
+    <string name="balance">Solde</string>
+    <string name="income">Revenus</string>
+    <string name="expenses">Dépenses</string>
+    <string name="empty_list">Aucune opération.\nAppuyez sur « Ajouter » pour commencer.</string>
+    <string name="add">Ajouter</string>
+    <string name="stats">Statistiques</string>
+
+    <string name="title_new">Nouvelle opération</string>
+    <string name="title_edit">Modifier l\'opération</string>
+    <string name="hint_title">Titre</string>
+    <string name="hint_amount">Montant (TND)</string>
+    <string name="hint_note">Note (facultatif)</string>
+    <string name="type_expense">Dépense</string>
+    <string name="type_income">Revenu</string>
+    <string name="category">Catégorie</string>
+    <string name="date">Date</string>
+    <string name="save">Enregistrer</string>
+    <string name="cancel">Annuler</string>
+
+    <string name="error_title">Veuillez saisir un titre</string>
+    <string name="error_amount">Montant invalide</string>
+    <string name="saved">Opération enregistrée</string>
+    <string name="deleted">Opération supprimée</string>
+
+    <string name="delete_title">Supprimer ?</string>
+    <string name="delete_message">Voulez-vous vraiment supprimer « %1$s » ?</string>
+    <string name="delete">Supprimer</string>
+
+    <string name="stats_title">Dépenses par catégorie</string>
+    <string name="stats_empty">Pas encore de dépenses à afficher.</string>
+
+    <string-array name="categories_expense">
+        <item>Alimentation</item>
+        <item>Transport</item>
+        <item>Logement</item>
+        <item>Loisirs</item>
+        <item>Santé</item>
+        <item>Études</item>
+        <item>Autre</item>
+    </string-array>
+
+    <string-array name="categories_income">
+        <item>Salaire</item>
+        <item>Bourse</item>
+        <item>Cadeau</item>
+        <item>Autre</item>
+    </string-array>
+</resources>
